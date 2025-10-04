@@ -1,0 +1,236 @@
+/* ---- A Fresh New Design for Maham, with all my love - Zainish ---- */
+
+/* -- Importing our new, soft and thin font: Quicksand -- */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap');
+
+/* -- Basic Body Styling -- */
+body {
+    font-family: 'Quicksand', sans-serif; 
+    margin: 0;
+    transition: background-color 0.5s ease;
+    text-align: center;
+}
+
+
+/* Homepage: Soft Pink */
+.home-page { background-color: #fff0f1; }
+.home-page .main-color { color: #d98ca1; }
+.home-page nav { background-color: #ffcad4; }
+
+/* Fav Page: Soft Blue */
+.fav-page { background-color: #eff6ff; }
+.fav-page .main-color { color: #6a9fcf; }
+.fav-page nav { background-color: #d4e4f7; }
+
+/* Song Page: Soft Green */
+.song-page { background-color: #f0fff4; }
+.song-page .main-color { color: #7aaa91; }
+.song-page nav { background-color: #d9f0e0; }
+
+/* Miss Page: Soft Yellow */
+.miss-page { background-color: #fffbeb; }
+.miss-page .main-color { color: #d4b163; }
+.miss-page nav { background-color: #fcf0cd; }
+
+/* Countdown Page: Soft Purple */
+.countdown-page { background-color: #f5f3ff; }
+.countdown-page .main-color { color: #8f82d4; }
+.countdown-page nav { background-color: #e0d8ff; }
+
+/* --- Soft Red "Love" Page --- */
+.love-page { background-color: #ffebee; } /* A very soft, rosy red */
+.love-page .main-color { color: #c85c5c; } /* A deeper, warm red */
+.love-page nav { background-color: #ffcdd2; } /* A gentle pastel red */
+
+
+/* -- The Navigation Bar (Now scrolls with the page!) -- */
+nav {
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.nav-logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* -- The Hamburger Menu Icon for Mobile -- */
+.hamburger-menu {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hamburger-menu span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: #333;
+    border-radius: 3px;
+}
+
+/* -- Content Styling -- */
+.container {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.birthday-wish {
+    font-size: 4.5em;
+    font-weight: 700;
+    margin: 60px 0 10px 0;
+}
+
+.from-zainish {
+    font-size: 2em;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.page-title {
+    font-size: 3.5em;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.heart-list {
+    list-style: none;
+    padding: 0;
+}
+
+.heart-list li {
+    background-color: rgba(255, 255, 255, 0.7);
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    max-width: 700px;
+    font-size: 1.5em;
+    font-weight: 500;
+    color: #444; 
+}
+
+/* -- Song and Countdown Pages -- */
+.song-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.song-grid iframe {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.countdown-large {
+    font-size: 3.5em;
+    font-weight: 700;
+    padding: 40px;
+    border-radius: 25px;
+    line-height: 1.5;
+    background-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* -- Cat Stickers -- */
+.cat-sticker {
+    position: fixed;
+    width: 130px;
+    z-index: -1; 
+    opacity: 0.8;
+    pointer-events: none;
+    opacity: 50%;
+}
+
+/* -- Style for the cute "Play from..." notes on the song page -- */
+.play-from-note {
+    font-size: 1.1em;
+    font-weight: 500;
+    margin-top: -20px; /* Pulls the note a little closer to the player */
+    padding-bottom: 20px;
+    color: #555; /* A soft, readable grey */
+    opacity: 0.8;
+}
+
+.love-language-list {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.love-language-list p {
+    margin: 12px 0;
+    font-size: 1.6em;
+    font-weight: 500;
+    color: #444; /* Soft grey for readability */
+}
+
+
+/* --- RESPONSIVE DESIGN FOR MOBILE --- */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; 
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        background-color: inherit;
+        padding: 20px 0;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    
+    .nav-links.nav-active {
+        display: flex; 
+    }
+
+    .hamburger-menu {
+        display: flex;
+    }
+
+    .birthday-wish { font-size: 2.8em; }
+    .page-title { font-size: 2.5em; }
+    .heart-list li { font-size: 1.2em; }
+    .countdown-large { font-size: 1.8em; }
+    .cat-sticker { width: 90px; }
+
+    .love-language-list p {
+        font-size: 1.3em;
+    }
+
+}
